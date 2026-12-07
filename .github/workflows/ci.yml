@@ -4,7 +4,7 @@ name: CI churn
 # Déclencheur : chaque push sur develop ou sur une branche de TP
 on:
   push:
-    branches: ["develop", "tp*"]
+    branches: ["develop", "lab0*"]
 
 jobs:
   # ----- Job 1 : entraîner le modèle et lancer les tests -----
